@@ -1,25 +1,11 @@
----
-title: Laboratorio Jefferson
-emoji: 🎙️
-colorFrom: red
-colorTo: gray
-sdk: gradio
-sdk_version: 6.33.0
-python_version: "3.12"
-app_file: app.py
-pinned: false
-license: mit
-suggested_hardware: cpu-basic
-short_description: Transcripción Jefferson para análisis de la conversación
----
-
 # Laboratorio Jefferson · v1.0
 
 Transcripción de entrevistas con el sistema Jefferson para el análisis de la conversación. Parte de los laboratorios abiertos de Investiga Lab.
 
-- **Presentación:** https://investigalab.com/laboratorios/jefferson/
+Esta versión se instala y corre en tu propio computador: el audio de las entrevistas no sale de tu equipo.
+
 - **Taller de transcripción Jefferson:** https://investigalab.com/cursos/entrevistas/#taller-jefferson
-- **App en Hugging Face (pendiente de crear):** https://huggingface.co/spaces/Elvervisual/laboratorio-jefferson
+- **Versión web, sin instalar nada:** https://investigalab.com/laboratorios/jefferson/ (paleta, validación, numeración y exportación; la transcripción automática de audio está solo en esta versión local)
 
 ## Qué hace
 
