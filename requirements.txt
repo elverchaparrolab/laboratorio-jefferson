@@ -1,0 +1,8 @@
+gradio==6.33.0
+faster-whisper>=1.1,<2
+# faster-whisper 1.2.1 falla con PyAV 17 o superior (decode_audio usa un argumento retirado).
+# Verificado con av 16.1.0.
+av>=11,<17
+numpy
+pandas
+python-docx
